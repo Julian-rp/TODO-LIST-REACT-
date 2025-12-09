@@ -1,4 +1,6 @@
 [build]
+  # Directorio base del proyecto
+  base = "frontend"
   # Comando para construir el proyecto
   command = "npm run build"
   # Directorio donde se generan los archivos estáticos
